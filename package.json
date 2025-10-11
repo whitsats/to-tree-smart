@@ -1,6 +1,6 @@
 {
     "name": "to-tree-smart",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "description": "A smart and efficient tree data structure converter that transforms flat arrays into hierarchical tree structures",
     "keywords": [
         "tree",
