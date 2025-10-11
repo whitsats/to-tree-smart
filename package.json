@@ -1,0 +1,38 @@
+{
+  "name": "to-tree-smart",
+  "version": "1.0.0",
+  "description": "A smart and efficient tree data structure converter that transforms flat arrays into hierarchical tree structures",
+  "keywords": [
+    "tree",
+    "tree-structure",
+    "flat-to-tree",
+    "data-structure",
+    "hierarchy",
+    "nested",
+    "convert",
+    "typescript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/whitsats/to-tree-smart.git"
+  },
+  "license": "MIT",
+  "author": "whitsats",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && rollup -c",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@rollup/plugin-typescript": "^11.1.5",
+    "rollup": "^4.9.1",
+    "tslib": "^2.6.2",
+    "typescript": "^5.3.3"
+  }
+}
