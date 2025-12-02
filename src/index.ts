@@ -72,11 +72,14 @@ export function toTreeSmart<T extends TreeNode>(
     keepEmptyChildren = false,
   } = options;
 
+  // 使用浅拷贝复制数组元素，防止修改源数据，同时避免 JSON.parse/stringify 导致的数据丢失（如函数、Symbol等）
+  const list: T[] = data.map((item) => ({ ...item }));
+
   // 使用 Map 构建节点映射，时间复杂度 O(n)
   const nodeMap = new Map<number, T>();
 
   // 第一次遍历：初始化所有节点
-  data.forEach((item) => {
+  list.forEach((item) => {
     (item as any)[childrenKey] = []; // 初始化children为空数组
     nodeMap.set((item as any)[idKey], item);
   });
@@ -84,7 +87,7 @@ export function toTreeSmart<T extends TreeNode>(
   const roots: T[] = [];
 
   // 第二次遍历：构建树形结构
-  data.forEach((item) => {
+  list.forEach((item) => {
     const currentNode = nodeMap.get((item as any)[idKey]);
     const parentId = (item as any)[parentIdKey];
 
