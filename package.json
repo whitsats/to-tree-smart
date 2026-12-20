@@ -16,7 +16,7 @@
         "type": "git",
         "url": "https://github.com/whitsats/to-tree-smart.git"
     },
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "author": "whitsats",
     "main": "dist/index.cjs",
     "module": "dist/index.mjs",
